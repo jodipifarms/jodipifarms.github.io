@@ -1,6 +1,6 @@
 # Jodipi Farms website
 
-A responsive, static website for Jodipi Farms, based in Kadapa, Andhra Pradesh. Built with plain HTML, CSS and JavaScript so it can be hosted directly on GitHub Pages without a build step.
+A responsive, static website for Jodipi Farms, based in Annamayya, Andhra Pradesh. Built with plain HTML, CSS and JavaScript so it can be hosted directly on GitHub Pages without a build step.
 
 ## Publish on GitHub Pages
 
