@@ -235,7 +235,7 @@
     </section>
   </main>
   <footer>
-    <div class="footer-inner wrap"><span>© <span id="year">2026</span> Jodipi Farms. Rooted in Kadapa.</span><a href="#home">Back to top ↑</a></div>
+    <div class="footer-inner wrap"><span>© <span id="year">2026</span> Jodipi Farms. Rooted in Kadapa. <span>Updated <time id="site-updated"></time></span></span><a href="#home">Back to top ↑</a></div>
   </footer>
   <script>
     const menuButton = document.querySelector('.menu-toggle');
@@ -252,6 +252,11 @@
       menuButton.setAttribute('aria-label', 'Open navigation menu');
     }));
     document.querySelector('#year').textContent = new Date().getFullYear();
+    const updatedDate = new Date(document.lastModified);
+  document.getElementById('site-updated').textContent = updatedDate.toLocaleDateString('en-US', {
+    month: 'long',
+    year: 'numeric'
+  });
   </script>
 </body>
 </html>
